@@ -1,0 +1,18 @@
+# Olumide Boyowa — IT Support Projects
+
+Help Desk / IT Support Analyst based in Dallas–Fort Worth, TX (remote US). Tier 1 support experience with Freshservice (15–20 tickets/day, 30–60 minute resolution vs 1–2 hour SLA), Microsoft 365, Active Directory, MFA, Windows 11, and macOS support. CompTIA A+, Network+, Security+, Server+; ITIL Foundation; M.S. Information Technology Management (WGU).
+
+- LinkedIn: https://linkedin.com/in/olumide-boyowa-ob
+- Medium: https://medium.com/@oluboyowa
+- Email: oluboyowa@gmail.com
+
+## Projects
+| Project | What it shows | Status |
+|---|---|---|
+| [AWS Infrastructure with Terraform](aws-terraform-infrastructure/) | Modular, multi-environment AWS infrastructure as code (EC2, S3, VPC, IAM, CloudWatch, CloudTrail, Route 53, Auto Scaling) | Completed lab, documented on Medium |
+| [AWS IAM Migration Automation](aws-iam-migration-automation/) | Automated migration/management of 100 IAM users in a lab scenario | Completed lab, documented on Medium |
+| [Microsoft 365 + Intune Lab](microsoft-365-intune-lab/) | Entra ID, Conditional Access/MFA, shared mailboxes, Teams/SharePoint permissions, Intune enrollment/compliance | In progress |
+| [ServiceNow Tier 1 Lab](servicenow-tier1-lab/) | Incident/request workflow, catalog, knowledge, SLAs, dashboard in a personal developer instance | Planned |
+| [PowerShell Help Desk Toolkit](powershell-helpdesk-toolkit/) | Documented scripts for common Tier 1 tasks | Planned |
+
+Lab projects are labeled honestly as lab experience, not production.
