@@ -11,6 +11,7 @@ Help Desk / IT Support Analyst based in Dallas–Fort Worth, TX (remote US). Tie
 |---|---|---|
 | [AWS Infrastructure with Terraform](aws-terraform-infrastructure/) | Modular, multi-environment AWS infrastructure as code (EC2, S3, VPC, IAM, CloudWatch, CloudTrail, Route 53, Auto Scaling) | Completed lab, documented on Medium |
 | [AWS IAM Migration Automation](aws-iam-migration-automation/) | Automated migration/management of 100 IAM users in a lab scenario | Completed lab, documented on Medium |
+| [Production-Ready Web App on AWS](aws-production-web-app/) | EC2 + nginx/Flask app, private RDS PostgreSQL, IAM role + Secrets Manager, Terraform, health/negative connectivity checks | Completed lab (own implementation) |
 | [Microsoft 365 + Intune Lab](microsoft-365-intune-lab/) | Entra ID, Conditional Access/MFA, shared mailboxes, Teams/SharePoint permissions, Intune enrollment/compliance | In progress |
 | [ServiceNow Tier 1 Lab](servicenow-tier1-lab/) | Incident/request workflow, catalog, knowledge, SLAs, dashboard in a personal developer instance | Planned |
 | [PowerShell Help Desk Toolkit](powershell-helpdesk-toolkit/) | Documented scripts for common Tier 1 tasks | Planned |
