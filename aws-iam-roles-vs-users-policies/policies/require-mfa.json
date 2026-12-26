@@ -1,0 +1,48 @@
+{
+  "Statement": [
+    {
+      "Action": [
+        "iam:CreateVirtualMFADevice",
+        "iam:EnableMFADevice",
+        "iam:GetUser",
+        "iam:ListMFADevices",
+        "iam:ResyncMFADevice"
+      ],
+      "Effect": "Allow",
+      "Resource": [
+        "arn:aws:iam::*:user/${aws:username}",
+        "arn:aws:iam::*:mfa/${aws:username}"
+      ],
+      "Sid": "AllowMfaSelfServiceForOwnAccountOnly"
+    },
+    {
+      "Action": [
+        "iam:ListVirtualMFADevices",
+        "sts:GetSessionToken"
+      ],
+      "Effect": "Allow",
+      "Resource": "*",
+      "Sid": "AllowSessionTokenAndDeviceListing"
+    },
+    {
+      "Condition": {
+        "BoolIfExists": {
+          "aws:MultiFactorAuthPresent": "false"
+        }
+      },
+      "Effect": "Deny",
+      "NotAction": [
+        "iam:CreateVirtualMFADevice",
+        "iam:EnableMFADevice",
+        "iam:GetUser",
+        "iam:ListMFADevices",
+        "iam:ListVirtualMFADevices",
+        "iam:ResyncMFADevice",
+        "sts:GetSessionToken"
+      ],
+      "Resource": "*",
+      "Sid": "DenyEverythingElseWithoutMfa"
+    }
+  ],
+  "Version": "2012-10-17"
+}

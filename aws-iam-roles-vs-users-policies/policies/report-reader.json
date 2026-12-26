@@ -1,0 +1,29 @@
+{
+  "Statement": [
+    {
+      "Action": [
+        "s3:GetObject"
+      ],
+      "Effect": "Allow",
+      "Resource": "arn:aws:s3:::REPLACE_WITH_REPORTS_BUCKET/reports/*",
+      "Sid": "ReadReportsPrefixOnly"
+    },
+    {
+      "Action": [
+        "s3:ListBucket"
+      ],
+      "Condition": {
+        "StringLike": {
+          "s3:prefix": [
+            "reports/",
+            "reports/*"
+          ]
+        }
+      },
+      "Effect": "Allow",
+      "Resource": "arn:aws:s3:::REPLACE_WITH_REPORTS_BUCKET",
+      "Sid": "ListReportsPrefixOnly"
+    }
+  ],
+  "Version": "2012-10-17"
+}

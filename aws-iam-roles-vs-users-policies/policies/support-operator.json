@@ -1,0 +1,29 @@
+{
+  "Statement": [
+    {
+      "Action": [
+        "ec2:StartInstances",
+        "ec2:StopInstances",
+        "ec2:RebootInstances"
+      ],
+      "Condition": {
+        "StringEquals": {
+          "aws:ResourceTag/SupportManaged": "true"
+        }
+      },
+      "Effect": "Allow",
+      "Resource": "arn:aws:ec2:*:*:instance/*",
+      "Sid": "StartStopSupportManagedInstancesOnly"
+    },
+    {
+      "Action": [
+        "ec2:DescribeInstances",
+        "ec2:DescribeInstanceStatus"
+      ],
+      "Effect": "Allow",
+      "Resource": "*",
+      "Sid": "DescribeForContext"
+    }
+  ],
+  "Version": "2012-10-17"
+}

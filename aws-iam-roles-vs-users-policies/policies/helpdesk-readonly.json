@@ -1,0 +1,22 @@
+{
+  "Statement": [
+    {
+      "Action": [
+        "ec2:DescribeInstances",
+        "ec2:DescribeInstanceStatus",
+        "ec2:DescribeVolumes",
+        "cloudwatch:GetMetricData",
+        "cloudwatch:ListMetrics",
+        "logs:DescribeLogGroups",
+        "logs:FilterLogEvents",
+        "iam:GetUser",
+        "iam:ListGroupsForUser",
+        "iam:ListMFADevices"
+      ],
+      "Effect": "Allow",
+      "Resource": "*",
+      "Sid": "ReadOnlyDiagnostics"
+    }
+  ],
+  "Version": "2012-10-17"
+}

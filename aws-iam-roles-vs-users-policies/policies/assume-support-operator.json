@@ -1,0 +1,18 @@
+{
+  "Statement": [
+    {
+      "Action": [
+        "sts:AssumeRole"
+      ],
+      "Condition": {
+        "Bool": {
+          "aws:MultiFactorAuthPresent": "true"
+        }
+      },
+      "Effect": "Allow",
+      "Resource": "arn:aws:iam::REPLACE_WITH_ACCOUNT_ID:role/support-operator",
+      "Sid": "AssumeSupportOperatorWithMfa"
+    }
+  ],
+  "Version": "2012-10-17"
+}
