@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars (git-ignored) and adjust.
+aws_region          = "us-east-1"
+reports_bucket_name = "example-reports-bucket"
+create_lab_users    = false
+name_prefix         = "lab"
