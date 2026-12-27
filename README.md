@@ -13,6 +13,7 @@ Help Desk / IT Support Analyst based in Dallas–Fort Worth, TX (remote US). Tie
 | [AWS IAM Migration Automation](aws-iam-migration-automation/) | Automated migration/management of 100 IAM users in a lab scenario | Completed lab, documented on Medium |
 | [Production-Ready Web App on AWS](aws-production-web-app/) | EC2 + nginx/Flask app, private RDS PostgreSQL, IAM role + Secrets Manager, Terraform, health/negative connectivity checks | Completed lab (own implementation) |
 | [AWS IAM Roles vs. Users vs. Policies](aws-iam-roles-vs-users-policies/) | Least-privilege identity design: group-based access, MFA gate, assumable 1-hour operator role, keyless EC2 workload role, Python policy audit + tests | Completed lab (own implementation) |
+| [AWS Security with CloudTrail](aws-security-cloudtrail/) | Multi-region audit trail, KMS-encrypted S3 archive with log validation, CloudWatch metric-filter alarms (root use, no-MFA sign-in, IAM changes, trail tampering, denied calls), Python event-triage script + tests | Completed lab (own implementation) |
 | [Microsoft 365 + Intune Lab](microsoft-365-intune-lab/) | Entra ID, Conditional Access/MFA, shared mailboxes, Teams/SharePoint permissions, Intune enrollment/compliance | In progress |
 | [ServiceNow Tier 1 Lab](servicenow-tier1-lab/) | Incident/request workflow, catalog, knowledge, SLAs, dashboard in a personal developer instance | Planned |
 | [PowerShell Help Desk Toolkit](powershell-helpdesk-toolkit/) | Documented scripts for common Tier 1 tasks | Planned |
