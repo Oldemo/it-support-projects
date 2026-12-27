@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars (gitignored) and fill in your own values.
+aws_region         = "us-east-1"
+name_prefix        = "support-lab"
+alert_email        = "you@example.com" # optional; confirm the SNS email AWS sends
+log_retention_days = 30
+s3_expiration_days = 365
