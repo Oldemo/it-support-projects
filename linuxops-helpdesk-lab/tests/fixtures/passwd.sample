@@ -1,0 +1,8 @@
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+legacyapp:x:150:150:Legacy App:/opt/legacyapp:/bin/bash
+backdoor:x:0:0:Backup Admin:/root:/bin/bash
+olu:x:1000:1000:Olumide Boyowa:/home/olu:/bin/bash
+amara:x:1001:1001:Amara Okafor:/home/amara:/bin/bash
+svc-backup:x:1005:1005:Backup Service:/home/svc-backup:/usr/sbin/nologin
