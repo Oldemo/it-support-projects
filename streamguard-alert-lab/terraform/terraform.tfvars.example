@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars and fill in your own values.
+# instance_id   = "i-0123456789abcdef0"
+# alert_email   = "you@example.com"
+# aws_region    = "us-east-1"
