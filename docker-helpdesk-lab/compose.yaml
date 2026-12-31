@@ -1,0 +1,43 @@
+# Orchestration for the lab: one app service, hardened, with a health gate.
+#   docker compose up --build -d
+#   curl localhost:8080/health
+#   docker compose ps        # shows (healthy) once the healthcheck passes
+#   docker compose down
+services:
+  ticket-board:
+    build:
+      context: ./app
+    image: ticket-board:1.0.0
+    container_name: ticket-board
+    restart: unless-stopped
+    ports:
+      # Bind to loopback only in the lab; publishing on 0.0.0.0 would expose
+      # it to the whole LAN.
+      - "127.0.0.1:8080:8080"
+    environment:
+      PORT: "8080"
+    # Defence in depth: read-only root filesystem, no new privileges, all
+    # Linux capabilities dropped (the app needs none of them).
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 128M
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - support-net
+
+networks:
+  support-net:
+    driver: bridge
