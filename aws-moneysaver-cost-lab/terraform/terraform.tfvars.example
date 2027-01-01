@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and set your own values. Never commit real tfvars.
+aws_region            = "us-east-1"
+project               = "moneysaver"
+monthly_budget_usd    = 100
+anomaly_threshold_usd = 10
+alert_email           = "you@example.com"
